@@ -1,0 +1,11 @@
+[Unit]
+Description=Учебный сервер Node.js
+
+[Service]
+Type=simple
+WorkingDirectory=%h/project
+ExecStart=%h/node/bin/node %h/project/app.js
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
